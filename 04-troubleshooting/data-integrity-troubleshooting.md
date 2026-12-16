@@ -11,7 +11,7 @@ Tracing Data Integrity Issues Across Application Layers
 |---|---|
 | Category | Troubleshooting |
 | Type | Engineering Case Study |
-| Published | 2026-12-16 |
+| Published | 2025-12-16 |
 | Status | Resolved Cases & Technical Retrospective |
 | Keywords | MyBatis, Transaction, Data Integrity, Debugging |
 
