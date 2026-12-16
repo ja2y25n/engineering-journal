@@ -31,6 +31,11 @@ and lessons learned from software development.
 |---|---|
 | [요구사항정의서가 없는 레거시 시스템을 어떻게 분석할 것인가?](01-system-modernization/legacy-analysis.md) | Case Study |
 
+### 02. Database Engineering
+
+| Article | Type |
+|---|---|
+| [DBMS 전환은 왜 단순한 SQL 변환이 아닌가?](02-database/cross-dbms-migration.md) | Case Study |
 ## Documentation Approach
 
 기록의 목적과 성격에 따라 다음 세 가지 형식을 사용합니다.
