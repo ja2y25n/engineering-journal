@@ -10,7 +10,7 @@ Beyond SQL Syntax: Cross-DBMS Migration
 |---|---|
 | Category | Database Engineering |
 | Type | Engineering Case Study |
-| Published | 2026-12-16 |
+| Published | 2026-11-10 |
 | Status | Schema Migration & Sample Data Validation |
 | Keywords | CUBRID, PostgreSQL, Data Integrity, Transaction, MyBatis |
 
