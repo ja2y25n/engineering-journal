@@ -36,6 +36,13 @@ and lessons learned from software development.
 | Article | Type |
 |---|---|
 | [DBMS 전환은 왜 단순한 SQL 변환이 아닌가?](02-database/cross-dbms-migration.md) | Case Study |
+
+### 03. Backend Architecture
+
+| Article | Type |
+|---|---|
+| [권한 검증은 왜 단순한 문자열 비교의 문제가 아닌가?](03-backend/authorization-design.md) | Case Study |
+
 ## Documentation Approach
 
 기록의 목적과 성격에 따라 다음 세 가지 형식을 사용합니다.
