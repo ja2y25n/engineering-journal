@@ -10,7 +10,7 @@ Designing a Reliable Authorization Architecture
 |---|---|
 | Category | Backend Architecture |
 | Type | Engineering Case Study |
-| Published | 2026-12-16 |
+| Published | 2026-10-22 |
 | Status | Authorization Refactoring / Access Control Design |
 | Keywords | Authorization, Set, N+1, Policy, MVC |
 
