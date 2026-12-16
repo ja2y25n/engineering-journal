@@ -25,48 +25,13 @@ and lessons learned from software development.
 
 ## Selected Articles
 
-### 01. System Modernization
-
-| Article | Type |
+| Article | Engineering Focus |
 |---|---|
-| [요구사항정의서가 없는 레거시 시스템을 어떻게 분석할 것인가?](01-system-modernization/legacy-analysis.md) | Case Study |
-
-### 02. Database Engineering
-
-| Article | Type |
-|---|---|
-| [DBMS 전환은 왜 단순한 SQL 변환이 아닌가?](02-database/cross-dbms-migration.md) | Case Study |
-
-### 03. Backend Architecture
-
-| Article | Type |
-|---|---|
-| [권한 검증은 왜 단순한 문자열 비교의 문제가 아닌가?](03-backend/authorization-design.md) | Case Study |
-
-### 04. Troubleshooting
-
-| Article | Type |
-|---|---|
-| [SQL은 정상적으로 실행되는데 왜 업무 데이터가 정상적으로 저장되지 않을까?](04-troubleshooting/data-integrity-troubleshooting.md) | Case Study |
-
-### 05. AI Engineering
-
-| Article | Type |
-|---|---|
-| [AI와 함께 개발할 때 개발자는 무엇을 통제해야 하는가?](05-ai-engineering/ai-assisted-development.md) | Case Study |
-
-## Documentation Approach
-
-기록의 목적과 성격에 따라 다음 세 가지 형식을 사용합니다.
-
-- **Engineering Case Study**
-  실제 기술적 문제의 분석 및 해결 과정
-
-- **Architecture Decision Record (ADR)**
-  기술적 선택의 배경, 대안 및 트레이드오프
-
-- **Engineering Learning Note**
-  개발 과정에서 얻은 기술적 지식과 통찰
+| [AI와 함께 개발할 때 개발자는 무엇을 통제해야 하는가?](05-ai-engineering/ai-assisted-development.md) | AI collaboration and verification |
+| [DBMS 전환은 왜 단순한 SQL 변환이 아닌가?](02-database/cross-dbms-migration.md) | Database compatibility and integrity |
+| [요구사항정의서가 없는 레거시 시스템을 어떻게 분석할 것인가?](01-system-modernization/legacy-analysis.md) | System analysis and modernization |
+| [권한 검증은 왜 단순한 문자열 비교의 문제가 아닌가?](03-backend/authorization-design.md) | Backend architecture |
+| [SQL은 정상적으로 실행되는데 왜 업무 데이터가 정상적으로 저장되지 않을까?](04-troubleshooting/data-integrity-troubleshooting.md) | Operational troubleshooting |
 
 ## Engineering Principles
 
@@ -85,14 +50,26 @@ and lessons learned from software development.
 확인되지 않은 내용은 가설 또는 추가 검증 대상으로
 명시합니다.
 
-## Confidentiality
+## Documentation Approach
+기록의 목적과 성격에 따라 다음 세 가지 형식을 사용합니다.
 
-This repository contains generalized engineering
-experiences and technical insights.
+- **Engineering Case Study**
+  실제 기술적 문제의 분석 및 해결 과정
 
-Proprietary source code, production data, internal
-system information, and confidential business
-requirements are not included.
+- **Architecture Decision Record (ADR)**
+  기술적 선택의 배경, 대안 및 트레이드오프
+
+- **Engineering Learning Note**
+  개발 과정에서 얻은 기술적 지식과 통찰
+
+  
+- Problem and context
+- Investigation and technical decisions
+- Implementation and verification
+- Lessons learned and limitations
+
+Examples and diagrams are generalized
+for technical documentation purposes.
 
 ---
 
