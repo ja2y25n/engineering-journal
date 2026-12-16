@@ -43,6 +43,12 @@ and lessons learned from software development.
 |---|---|
 | [권한 검증은 왜 단순한 문자열 비교의 문제가 아닌가?](03-backend/authorization-design.md) | Case Study |
 
+### 04. Troubleshooting
+
+| Article | Type |
+|---|---|
+| [SQL은 정상적으로 실행되는데 왜 업무 데이터가 정상적으로 저장되지 않을까?](04-troubleshooting/data-integrity-troubleshooting.md) | Case Study |
+
 ## Documentation Approach
 
 기록의 목적과 성격에 따라 다음 세 가지 형식을 사용합니다.
