@@ -49,6 +49,12 @@ and lessons learned from software development.
 |---|---|
 | [SQL은 정상적으로 실행되는데 왜 업무 데이터가 정상적으로 저장되지 않을까?](04-troubleshooting/data-integrity-troubleshooting.md) | Case Study |
 
+### 05. AI Engineering
+
+| Article | Type |
+|---|---|
+| [AI와 함께 개발할 때 개발자는 무엇을 통제해야 하는가?](05-ai-engineering/ai-assisted-development.md) | Case Study |
+
 ## Documentation Approach
 
 기록의 목적과 성격에 따라 다음 세 가지 형식을 사용합니다.
