@@ -890,6 +890,15 @@ AI가 수행할 작업의 범위뿐 아니라
 - [권한 검증은 왜 단순한 문자열 비교의 문제가 아닌가?](../03-backend/authorization-design.md)
 - [SQL은 정상적으로 실행되는데 왜 업무 데이터가 정상적으로 저장되지 않을까?](../04-troubleshooting/data-integrity-troubleshooting.md)
 
+
+## Related Project
+
+[MigrationGuard — Offline Migration QA Workbench](https://github.com/ja2y25n/migrationguard)
+
+기존 AI 협업 개발 경험과 검증 자동화의
+문제의식을 독립적인 합성 데이터 기반
+마이그레이션 QA 프로젝트로 발전시킨 사례다.
+
 ---
 
 AI Disclosure
