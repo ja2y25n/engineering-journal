@@ -9,7 +9,7 @@ Analyzing a Legacy System Without a Requirements Specification
 |---|---|
 | Category | System Modernization |
 | Type | Engineering Case Study |
-| Published | 2026-12-16 (게시일에 맞게 수정) |
+| Published | 2026-09-29 |
 | Status | Analysis & Design / Migration in Progress |
 | Keywords | Legacy, Reverse Engineering, Gap Analysis, Spring MVC |
 
