@@ -23,6 +23,14 @@ and lessons learned from software development.
 | AI Engineering | AI 협업 개발 및 검증 프로세스 |
 | Engineering Practices | 개발 방법론 및 기술적 의사결정 |
 
+## Selected Articles
+
+### 01. System Modernization
+
+| Article | Type |
+|---|---|
+| [요구사항정의서가 없는 레거시 시스템을 어떻게 분석할 것인가?](01-system-modernization/legacy-analysis.md) | Case Study |
+
 ## Documentation Approach
 
 기록의 목적과 성격에 따라 다음 세 가지 형식을 사용합니다.
